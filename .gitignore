@@ -1,0 +1,5 @@
+# Ignore all puzzle input files
+**/input.txt
+
+# Ignore Vim swap files
+*.swp
